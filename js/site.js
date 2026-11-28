@@ -140,18 +140,18 @@
     var img = document.getElementById("compete-vs-img");
     var root = document.querySelector("#compete .tabset");
     if (!img || !root) return;
+    var source = img.parentNode && img.parentNode.querySelector("source");
     var tabs = root.querySelectorAll('[role="tab"]');
     function apply(btn) {
       var src = btn.getAttribute("data-vs-src");
+      var webp = btn.getAttribute("data-vs-webp");
       var alt = btn.getAttribute("data-vs-alt");
+      if (webp && source) source.setAttribute("srcset", webp);
       if (src) img.setAttribute("src", src);
       if (alt) img.setAttribute("alt", alt);
     }
     tabs.forEach(function (btn) {
       btn.addEventListener("click", function () { apply(btn); });
-      // preload the other stills
-      var src = btn.getAttribute("data-vs-src");
-      if (src) { var p = new Image(); p.src = src; }
     });
   }
   setupCompeteVs();
@@ -330,12 +330,45 @@
     });
     track.insertBefore(before, track.firstChild);
     track.appendChild(after);
-    /* iOS Safari often skips loading="lazy" inside a horizontal scroller / cloned track. */
-    root.querySelectorAll(".cf-item img").forEach(function (img) {
-      img.loading = "eager";
-      img.removeAttribute("loading");
-    });
     var items = Array.prototype.slice.call(root.querySelectorAll(".cf-item"));
+    /* Do not use native loading=lazy here: iOS often skips it inside a cloned horizontal scroller.
+       Only hydrate the visible card and a small window around it. */
+    var HYDRATE_WINDOW = 3;
+    function hydrateImg(img) {
+      if (!img || img.dataset.hydrated === "1") return;
+      var source = img.parentNode && img.parentNode.querySelector("source");
+      var srcset = source && source.getAttribute("data-srcset");
+      var src = img.getAttribute("data-src");
+      if (srcset && source) source.setAttribute("srcset", srcset);
+      if (src) img.setAttribute("src", src);
+      img.dataset.hydrated = "1";
+    }
+    function hydrateVideo(v) {
+      if (!v || v.dataset.hydrated === "1") return;
+      var poster = v.getAttribute("data-poster") || v.getAttribute("data-poster-jpg");
+      if (poster) v.setAttribute("poster", poster);
+      var src = v.getAttribute("data-video-src");
+      if (src && !v.querySelector("source")) {
+        var s = document.createElement("source");
+        s.src = src;
+        s.type = "video/mp4";
+        v.appendChild(s);
+        try { v.load(); } catch (err) {}
+      }
+      v.dataset.hydrated = "1";
+    }
+    function hydrateAround(center) {
+      if (center < 0) return;
+      if (!visible) return;
+      for (var i = center - HYDRATE_WINDOW; i <= center + HYDRATE_WINDOW; i++) {
+        if (i < 0 || i >= items.length) continue;
+        var it = items[i];
+        var img = it.querySelector("img");
+        if (img) hydrateImg(img);
+        var vid = it.querySelector("video");
+        if (vid) hydrateVideo(vid);
+      }
+    }
     var cur = -1, raf = 0, jumping = false;
     var autoOn = !reduce, visible = false, held = false, userPaused = false;
     var tickTimer = 0, resumeTimer = 0;
@@ -478,6 +511,7 @@
           else c.removeAttribute("aria-current");
         });
       }
+      hydrateAround(best);
       syncNfcVideos();
     }
 
@@ -606,7 +640,10 @@
     }
     function setVisible(v) {
       visible = !!v;
-      if (visible) schedule();
+      if (visible) {
+        hydrateAround(cur > -1 ? cur : n);
+        schedule();
+      }
       else clearTimeout(tickTimer);
       syncNfcVideos();
     }
@@ -640,11 +677,56 @@
     });
   });
 
-  /* video: try autoplay muted; keep controls visible if needed */
+  /* Insights clip: do not download or play until near the viewport. */
+  function hydrateDeferredVideo(v) {
+    if (!v || v.dataset.hydrated === "1") return;
+    var poster = v.getAttribute("data-poster") || v.getAttribute("data-poster-jpg");
+    if (poster && !v.getAttribute("poster")) v.setAttribute("poster", poster);
+    var src = v.getAttribute("data-video-src");
+    if (src && !v.querySelector("source")) {
+      var s = document.createElement("source");
+      s.src = src;
+      s.type = "video/mp4";
+      v.appendChild(s);
+    }
+    v.preload = "metadata";
+    try { v.load(); } catch (err) {}
+    v.dataset.hydrated = "1";
+  }
   document.querySelectorAll("video[data-auto]").forEach(function (v) {
     v.muted = true;
     v.playsInline = true;
-    var p = v.play();
-    if (p && p.catch) p.catch(function () {});
+    function tryPlay() {
+      hydrateDeferredVideo(v);
+      var p = v.play();
+      if (p && p.catch) p.catch(function () {});
+    }
+    if ("IntersectionObserver" in window) {
+      var vo = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) {
+            tryPlay();
+            vo.unobserve(v);
+          }
+        });
+      }, { rootMargin: "300px 0px", threshold: 0.01 });
+      vo.observe(v);
+    }
   });
+
+  /* Service worker: network/SWR for HTML so a new publish shows up without a manual refresh;
+     cache-first for versioned CSS/JS/media so repeat visits are instant. Site stays usable if registration fails. */
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js?v=20261128t116", { scope: "./" }).catch(function () {});
+    navigator.serviceWorker.addEventListener("message", function (ev) {
+      if (ev.data && ev.data.type === "html-updated") {
+        if (sessionStorage.getItem("aiot-sw-reloaded") === "1") return;
+        sessionStorage.setItem("aiot-sw-reloaded", "1");
+        location.reload();
+      }
+    });
+    window.addEventListener("load", function () {
+      setTimeout(function () { sessionStorage.removeItem("aiot-sw-reloaded"); }, 4000);
+    });
+  }
 })();
