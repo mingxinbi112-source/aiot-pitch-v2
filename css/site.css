@@ -506,7 +506,7 @@ h3.mod-title {
 }
 .product-thumbs button:hover,
 .product-thumbs button:focus-visible { border-color: var(--copper); }
-.product-thumbs img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.product-thumbs img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; }
 .bands-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -523,6 +523,7 @@ h3.mod-title {
 }
 .bands-grid img {
   width: 100%;
+  height: auto;
   aspect-ratio: 2102 / 1280;
   object-fit: contain;
   display: block;
@@ -1801,4 +1802,12 @@ h3.mod-title {
   .quote-photo img {
     object-position: right center;
   }
+}
+
+/* ---------- t117: HTML width/height only reserve ratio; do not force intrinsic px height ---------- */
+img { height: auto; }
+.bands-grid picture,
+.product-thumbs picture {
+  display: block;
+  width: 100%;
 }

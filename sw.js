@@ -1,6 +1,6 @@
-/* AIoT pitch preview service worker — v20261128t116
+/* AIoT pitch preview service worker — v20261128t117
    Scope must be this folder (./), including GitHub Pages /aiot-pitch-v2/. */
-var VERSION = "20261128t116";
+var VERSION = "20261128t117";
 var CACHE = "aiot-pitch-" + VERSION;
 
 function sameOrigin(url) {
