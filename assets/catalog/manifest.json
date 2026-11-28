@@ -1,0 +1,282 @@
+[
+  {
+    "filename": "charm-gold-bar-pouch.png",
+    "source_photo": "photo-01-plush.jpg",
+    "category": "潮玩挂件",
+    "alt": "金色金条造型零钱包钥匙扣，带珠链和吊牌",
+    "treatment": "generated"
+  },
+  {
+    "filename": "charm-cream-plush.png",
+    "source_photo": "photo-01-plush.jpg",
+    "category": "潮玩挂件",
+    "alt": "米色毛绒挂件，配黄色吊牌和金属钥匙圈",
+    "treatment": "generated"
+  },
+  {
+    "filename": "charm-black-plush.png",
+    "source_photo": "photo-01-plush.jpg",
+    "category": "潮玩挂件",
+    "alt": "黑色毛绒挂件，配金属钥匙扣",
+    "treatment": "generated"
+  },
+  {
+    "filename": "charm-beige-plush-bib.png",
+    "source_photo": "photo-01-plush.jpg",
+    "category": "潮玩挂件",
+    "alt": "米色毛绒挂件，配绿色围兜、挂牌和浅色挂绳",
+    "treatment": "generated"
+  },
+  {
+    "filename": "charm-cartoon-plush.png",
+    "source_photo": "photo-01-plush.jpg",
+    "category": "潮玩挂件",
+    "alt": "绿米色卡通毛绒挂件，蓝色面部",
+    "treatment": "generated"
+  },
+  {
+    "filename": "charm-turtle-acrylic.png",
+    "source_photo": "photo-02-charms.jpg",
+    "category": "潮玩挂件",
+    "alt": "绿色乌龟图案亚克力挂件，带珠链",
+    "treatment": "rematted"
+  },
+  {
+    "filename": "charm-sleeping-figure.png",
+    "source_photo": "photo-02-charms.jpg",
+    "category": "潮玩挂件",
+    "alt": "睡姿人物图案亚克力挂件",
+    "treatment": "rematted"
+  },
+  {
+    "filename": "badge-illustrated.png",
+    "source_photo": "photo-02-charms.jpg",
+    "category": "徽章与纪念",
+    "alt": "圆形插画徽章",
+    "treatment": "rematted"
+  },
+  {
+    "filename": "badge-souvenir-coin.png",
+    "source_photo": "photo-02-charms.jpg",
+    "category": "徽章与纪念",
+    "alt": "带建筑图案的圆形纪念章",
+    "treatment": "rematted"
+  },
+  {
+    "filename": "badge-landscape-enamel.png",
+    "source_photo": "photo-02-charms.jpg",
+    "category": "徽章与纪念",
+    "alt": "彩色风景珐琅徽章，带车辆图案",
+    "treatment": "rematted"
+  },
+  {
+    "filename": "badge-ganyanchi-plaque.png",
+    "source_photo": "photo-02-charms.jpg",
+    "category": "徽章与纪念",
+    "alt": "长方形珐琅徽章，上有“甘盐池”字样",
+    "treatment": "rematted"
+  },
+  {
+    "filename": "badge-wedding-cat.png",
+    "source_photo": "photo-02-charms.jpg",
+    "category": "徽章与纪念",
+    "alt": "黑白卡通猫婚礼造型珐琅徽章",
+    "treatment": "rematted"
+  },
+  {
+    "filename": "jewelry-speckled-bead-bracelet.png",
+    "source_photo": "photo-03-jewelry.jpg",
+    "category": "饰品",
+    "alt": "透明洒金珠手串，带彩色吊饰",
+    "treatment": "generated"
+  },
+  {
+    "filename": "jewelry-gemstone-bracelet.png",
+    "source_photo": "photo-03-jewelry.jpg",
+    "category": "饰品",
+    "alt": "彩色混合珠石手串",
+    "treatment": "generated"
+  },
+  {
+    "filename": "jewelry-gold-inlay-bangle.png",
+    "source_photo": "photo-03-jewelry.jpg",
+    "category": "饰品",
+    "alt": "金色手镯，带深色镶饰",
+    "treatment": "generated"
+  },
+  {
+    "filename": "jewelry-dark-grey-ring.png",
+    "source_photo": "photo-03-jewelry.jpg",
+    "category": "饰品",
+    "alt": "深灰色戒指",
+    "treatment": "generated"
+  },
+  {
+    "filename": "jewelry-dark-red-ring.png",
+    "source_photo": "photo-03-jewelry.jpg",
+    "category": "饰品",
+    "alt": "深红色戒指",
+    "treatment": "generated"
+  },
+  {
+    "filename": "jewelry-pink-ring.png",
+    "source_photo": "photo-03-jewelry.jpg",
+    "category": "饰品",
+    "alt": "亮粉色戒指",
+    "treatment": "generated"
+  },
+  {
+    "filename": "jewelry-green-cord-bracelet.png",
+    "source_photo": "photo-03-jewelry.jpg",
+    "category": "饰品",
+    "alt": "绿色编绳手链，带结扣",
+    "treatment": "generated"
+  },
+  {
+    "filename": "band-typology-yomi-nf.png",
+    "source_photo": "band-green.jpg",
+    "category": "腕带与可穿戴",
+    "alt": "绿色分类型腕带，环面可见 Idealism、Yomi 与 NF",
+    "treatment": "official"
+  },
+  {
+    "filename": "band-typology-yomi-sp.png",
+    "source_photo": "band-yellow.jpg",
+    "category": "腕带与可穿戴",
+    "alt": "黄色分类型腕带，环面可见 Adventure、Yomi 与 SP",
+    "treatment": "official"
+  },
+  {
+    "filename": "band-typology-yomi-sj.png",
+    "source_photo": "band-blue.jpg",
+    "category": "腕带与可穿戴",
+    "alt": "蓝色分类型腕带，环面可见 Stability、Yomi 与 SJ",
+    "treatment": "official"
+  },
+  {
+    "filename": "band-typology-yomi-nt.png",
+    "source_photo": "band-purple.jpg",
+    "category": "腕带与可穿戴",
+    "alt": "紫色分类型腕带，环面可见 Innovation、Yomi 与 NT",
+    "treatment": "official"
+  },
+  {
+    "filename": "band-orange-fabric-strap.png",
+    "source_photo": "photo-04-bands.jpg",
+    "category": "腕带与可穿戴",
+    "alt": "橙色织物表带，银色搭扣",
+    "treatment": "generated"
+  },
+  {
+    "filename": "band-pink-silicone.png",
+    "source_photo": "photo-04-bands.jpg",
+    "category": "腕带与可穿戴",
+    "alt": "粉色硅胶手环，环面印有 DO NOT FEAR",
+    "treatment": "generated"
+  },
+  {
+    "filename": "band-dark-fabric.png",
+    "source_photo": "photo-04-bands.jpg",
+    "category": "腕带与可穿戴",
+    "alt": "深色织物手环，带标识",
+    "treatment": "generated"
+  },
+  {
+    "filename": "band-forest-watch-strap.png",
+    "source_photo": "photo-04-bands.jpg",
+    "category": "腕带与可穿戴",
+    "alt": "印有树林与幽灵图案的手表表带",
+    "treatment": "generated"
+  },
+  {
+    "filename": "band-teal-fitness.png",
+    "source_photo": "photo-04-bands.jpg",
+    "category": "腕带与可穿戴",
+    "alt": "蓝绿色织物运动手环，黑色搭扣",
+    "treatment": "generated"
+  },
+  {
+    "filename": "band-teal-double-loop.png",
+    "source_photo": "photo-04-bands.jpg",
+    "category": "腕带与可穿戴",
+    "alt": "蓝绿色双圈手环，玫瑰金搭扣",
+    "treatment": "generated"
+  },
+  {
+    "filename": "band-rainbow-event.png",
+    "source_photo": "photo-04-bands.jpg",
+    "category": "腕带与可穿戴",
+    "alt": "彩虹色活动腕带，文字含“创造大师”",
+    "treatment": "generated"
+  },
+  {
+    "filename": "band-clear-module-bangle.png",
+    "source_photo": "photo-04-bands.jpg",
+    "category": "腕带与可穿戴",
+    "alt": "透明手镯，带黑色方形模块",
+    "treatment": "generated"
+  },
+  {
+    "filename": "band-brown-braided.png",
+    "source_photo": "photo-04-bands.jpg",
+    "category": "腕带与可穿戴",
+    "alt": "棕色编织皮革手链",
+    "treatment": "generated"
+  },
+  {
+    "filename": "band-yomi-print-blue-gingham-bunny.png",
+    "source_photo": "detail-page-full.png（图鉴裁切，Real-ESRGAN x4）",
+    "category": "腕带与可穿戴",
+    "alt": "蓝色格纹印花腕带一对，白色小兔与月牙图案，表扣可见 Yomi 与金色线描图标",
+    "treatment": "upscaled-crop"
+  },
+  {
+    "filename": "band-yomi-print-lilac-angel-cat.png",
+    "source_photo": "detail-page-full.png（图鉴裁切，Real-ESRGAN x4）",
+    "category": "腕带与可穿戴",
+    "alt": "淡紫色印花腕带一对，天使小猫、星星与蘑菇图案，表扣可见 Yomi 与金色线描图标",
+    "treatment": "upscaled-crop"
+  },
+  {
+    "filename": "band-yomi-print-mint-cat-bouquet.png",
+    "source_photo": "detail-page-full.png（图鉴裁切，Real-ESRGAN x4）",
+    "category": "腕带与可穿戴",
+    "alt": "薄荷绿印花腕带一对，抱花束的小猫与叶片图案，表扣可见 Yomi 与金色线描图标",
+    "treatment": "upscaled-crop"
+  },
+  {
+    "filename": "band-yomi-print-mint-cloud-sprout.png",
+    "source_photo": "detail-page-full.png（图鉴裁切，Real-ESRGAN x4）",
+    "category": "腕带与可穿戴",
+    "alt": "薄荷绿印花腕带一对，云朵、嫩芽与爱心图案，表扣可见 Yomi 与金色线描图标",
+    "treatment": "upscaled-crop"
+  },
+  {
+    "filename": "band-yomi-print-purple-geometric-hamster.png",
+    "source_photo": "detail-page-full.png（图鉴裁切，Real-ESRGAN x4）",
+    "category": "腕带与可穿戴",
+    "alt": "紫色几何印花腕带一对，仓鼠与齿轮图案，表扣可见 Yomi 与金色线描图标",
+    "treatment": "upscaled-crop"
+  },
+  {
+    "filename": "band-yomi-print-skyblue-shield-cat.png",
+    "source_photo": "detail-page-full.png（图鉴裁切，Real-ESRGAN x4）",
+    "category": "腕带与可穿戴",
+    "alt": "天蓝格纹印花腕带一对，盾牌与领结小猫图案，表扣可见 Yomi 与金色线描图标",
+    "treatment": "upscaled-crop"
+  },
+  {
+    "filename": "band-yomi-print-yellow-hamster.png",
+    "source_photo": "detail-page-full.png（图鉴裁切，Real-ESRGAN x4）",
+    "category": "腕带与可穿戴",
+    "alt": "黄色印花腕带一对，仓鼠、滑板与星星图案，表扣可见 Yomi 与金色线描图标",
+    "treatment": "upscaled-crop"
+  },
+  {
+    "filename": "band-yomi-print-yellow-orange-cat.png",
+    "source_photo": "detail-page-full.png（图鉴裁切，Real-ESRGAN x4）",
+    "category": "腕带与可穿戴",
+    "alt": "黄色印花腕带一对，橘色小猫与星星图案，表扣可见 Yomi 与金色线描图标",
+    "treatment": "upscaled-crop"
+  }
+]
