@@ -330,6 +330,11 @@
     });
     track.insertBefore(before, track.firstChild);
     track.appendChild(after);
+    /* iOS Safari often skips loading="lazy" inside a horizontal scroller / cloned track. */
+    root.querySelectorAll(".cf-item img").forEach(function (img) {
+      img.loading = "eager";
+      img.removeAttribute("loading");
+    });
     var items = Array.prototype.slice.call(root.querySelectorAll(".cf-item"));
     var cur = -1, raf = 0, jumping = false;
     var autoOn = !reduce, visible = false, held = false, userPaused = false;

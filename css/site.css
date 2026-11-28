@@ -1717,3 +1717,45 @@ h3.mod-title {
 }
 
 .lightbox { padding: max(1rem, env(safe-area-inset-top, 0px)) max(1rem, env(safe-area-inset-right, 0px)) max(1rem, env(safe-area-inset-bottom, 0px)) max(1rem, env(safe-area-inset-left, 0px)); }
+
+/* ---------- t115: mobile photo crop, sharpness, type ---------- */
+/* Tall portrait phone: 16:9 full-bleed photos would keep only the empty center
+   of the linen table. Product sits on the right in cover / close / chapter stills. */
+@media (max-width: 1100px) and (orientation: portrait) {
+  .hero-photo,
+  .divider-photo,
+  .close-photo,
+  .quote-photo {
+    background-position: right center;
+  }
+}
+
+/* Narrow screens: slightly taller crop of 16:9 cinematic plates so subjects read
+   closer to the desktop viewing size. Official 1:1 / portrait plates unchanged. */
+@media (max-width: 860px) {
+  .plate:not(.portrait):not(.square) img,
+  .plate:not(.portrait):not(.square) video,
+  #compete-figure img,
+  .split-insights .product-video video {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center;
+  }
+  .divider .n { font-size: clamp(3.4rem, 20vw, 7rem); }
+  .divider h2 { font-size: clamp(1.7rem, 7vw, 2.6rem); }
+  h2.page-title { font-size: clamp(1.7rem, 7.2vw, 2.4rem); }
+  .lede { font-size: 0.95rem; }
+  .tabs button { font-size: 0.95rem; margin-right: 1.1rem; }
+  .cf-hint { font-size: 0.8rem; line-height: 1.65; padding: 0 0.4rem; }
+}
+
+@media (max-width: 560px) {
+  .team { grid-template-columns: 1fr; gap: 1.6rem; max-width: 22rem; }
+  .member .ph { max-width: 16rem; }
+  .expert { grid-template-columns: 5.6rem 1fr; gap: 0.85rem 1rem; }
+  .expert-photo { width: 5.6rem; }
+  .expert h3 { font-size: 1.25rem; }
+  .expert .bio { font-size: 0.88rem; line-height: 1.75; }
+  .close-lead h2 { font-size: clamp(1.65rem, 8vw, 2.15rem); }
+  .stat-row .n, .hero-metric .n, .year-kpi { font-size: clamp(2.1rem, 12vw, 3.2rem); }
+}
