@@ -717,7 +717,7 @@
   /* Service worker: network/SWR for HTML so a new publish shows up without a manual refresh;
      cache-first for versioned CSS/JS/media so repeat visits are instant. Site stays usable if registration fails. */
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js?v=20261128t117", { scope: "./" }).catch(function () {});
+    navigator.serviceWorker.register("sw.js?v=20261130t118", { scope: "./" }).catch(function () {});
     navigator.serviceWorker.addEventListener("message", function (ev) {
       if (ev.data && ev.data.type === "html-updated") {
         if (sessionStorage.getItem("aiot-sw-reloaded") === "1") return;
